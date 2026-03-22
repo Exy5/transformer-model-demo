@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip --version)",
+      "Bash(python -m venv venv)",
+      "Bash(source venv/Scripts/activate)",
+      "Bash(pip install:*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Georg\\Documents\\transformer-model-demo-llm\\.claude"
+    ]
+  }
+}

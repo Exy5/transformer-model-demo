@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "c:\\Users\\Georg\\Documents\\transformer-model-demo-llm\\.claude"
+    ],
+    "allow": [
+      "Bash(python train.py)"
+    ]
+  }
+}
